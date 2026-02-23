@@ -45,6 +45,7 @@ export function toggleChat() {
         if (isOpen) {
             dispatch(closeChat());
         } else {
+            // A test comment.
             dispatch(openChat());
         }
 
